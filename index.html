@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PockBit — Minimalist 32-Bit Handheld Player</title>
+  <title>PockBit — Retro Handheld Player for Android</title>
   <link rel="icon" type="image/png" href="icon.png" />
   <style>
     :root {
@@ -41,15 +41,21 @@
       color: #9ea3b0;
       margin: 0 0 24px;
     }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
     .btn {
       display: inline-block;
-      padding: 10px 20px;
+      padding: 10px 18px;
       border-radius: 999px;
       border: 1px solid #ffffff;
       color: #ffffff;
       text-decoration: none;
       font-weight: 500;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
     }
     .btn:hover {
       background: rgba(255, 255, 255, 0.12);
@@ -86,17 +92,20 @@
     <section class="hero">
       <img src="icon.png" alt="PockBit Logo" class="logo" />
       <h1>PockBit</h1>
-      <p class="subtitle">Minimalist, 100% offline 32-bit retro handheld player for Android<br />Reproductor minimalista y 100% offline de clásicos portátiles de 32 bits para Android</p>
-      <a class="btn" href="privacy-policy.html">Privacy Policy / Política de Privacidad</a>
+      <p class="subtitle">Minimalist, customizable 8 &amp; 32-bit retro handheld player for Android<br />Reproductor portátil retro de 8 y 32 bits personalizable para Android</p>
+      <div class="btn-row">
+        <a class="btn" href="privacy-policy.html">Privacy Policy / Privacidad</a>
+        <a class="btn" href="terms.html">Terms of Service / Condiciones</a>
+      </div>
     </section>
 
     <section class="card">
       <h2>Highlights / Características</h2>
       <ul>
-        <li>100% offline — zero ads, zero trackers, no Internet permission required.</li>
-        <li>Storage Access Framework (SAF) folder picker supporting <code>.gba</code> and <code>.zip</code> archives.</li>
-        <li>Customizable minimalist white-bordered controls: enhanced D-Pad, fixed stick, floating stick, 4-way/8-way toggle, and Bluetooth/USB-C controller support.</li>
-        <li>OpenGL ES 3.0 visual filters (Sharp pixels, Smooth, Retro LCD grid), Fast-Forward (2x/4x), real-time Rewind, and Quick Save States.</li>
+        <li>100% local files &amp; saves via Android Storage Access Framework (SAF) supporting <code>.gba</code>, <code>.gbc</code>, <code>.gb</code>, and <code>.zip</code> archives.</li>
+        <li>Optional translucent handheld console shell (Portrait &amp; Landscape) and 5 themes (Obsidian, PockBit Neon, Light, Atomic Purple, Glacier).</li>
+        <li>Customizable controls: D-Pad, fixed/floating stick, 4-way/8-way toggle, drag-and-drop layout editor, and Bluetooth/USB-C controller remapping.</li>
+        <li>OpenGL ES 3.0 filters, 60 Hz power profiles, Quick Save States, Auto-Resume, Cheats, Fast-Forward (2x/4x), and Real-Time Rewind.</li>
       </ul>
     </section>
 
@@ -110,7 +119,7 @@
     </section>
 
     <footer class="footer">
-      <p>Package: <code>com.pockbit.app</code> · <a href="privacy-policy.html">Privacy Policy</a></p>
+      <p>Package: <code>com.pockbit.app</code> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
     </footer>
   </main>
 </body>
